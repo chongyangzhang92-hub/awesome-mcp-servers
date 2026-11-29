@@ -310,6 +310,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.simpleicons.org/apple/999999" height="14"/> [Apple Shortcuts](https://github.com/recursechat/mcp-server-apple-shortcuts) - An MCP Server Integration with Apple Shortcuts
 
 <br />
+- [Sol Next (`sol-mcp`)](https://github.com/chongyangzhang92-hub/Sol-Next) - Zero-dependency Rust 2024 `stdio` MCP server and daily-driver Android 10–16 mobile AI agent (`v0.2.0`) with isolated background virtual display and local-first privacy.
+
 
 ## 📱 <a name="social-media"></a>Social Media
 
